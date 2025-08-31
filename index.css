@@ -1,0 +1,133 @@
+body {
+    padding: 0;
+    margin: 0;
+    background: #f7f8fa;
+}
+
+header.navbar {
+    background: #d3151b;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 20px;
+}
+
+.cancel-btn {
+    background: #fff;
+    color: #333;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 5px;
+}
+
+.container {
+    padding: 20px;
+}
+
+.left {
+    width: 30%;
+    float: left;
+}
+
+.right {
+    width: 65%;
+    float: right;
+}
+
+.card {
+    background: #fff;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.balance {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.summary-boxes {
+    margin-top: 10px;
+}
+
+.income-box {
+    background: #18b218;
+    color: rgb(163, 42, 126);
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.expense-box {
+    background: #43c2cb;
+    color: rgb(0, 255, 119);
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.filters {
+    margin-bottom: 10px;
+}
+
+.filters select {
+    padding: 5px;
+    margin-right: 10px;
+}
+
+.no-txn {
+    color: #777;
+    font-size: 14px;
+}
+
+.txn-type {
+    margin-bottom: 10px;
+}
+
+.txn-type button {
+    padding: 8px;
+    margin-right: 10px;
+    border: none;
+    border-radius: 5px;
+}
+
+.income-btn {
+    background: #5e4040;
+}
+
+.expense-btn {
+    background: #5c3333;
+}
+
+.add-transaction input,
+.add-transaction select {
+    width: 100%;
+    margin: 6px 0;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.add-btn {
+    background: #069b26;
+    color: #fff;
+    border: none;
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+    color: #777;
+    clear: both;
+}
